@@ -1,42 +1,7 @@
 {
   "username": "ArnavSahu26",
-  "generated_at": "2026-12-05T13:57:44.505438+00:00",
+  "generated_at": "2026-12-06T14:07:43.054567+00:00",
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1854,23 +1819,28 @@
     },
     {
       "date": "2026-12-05",
-      "count": 3,
+      "count": 5,
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
+      "count": 2,
       "level": 1
     }
   ],
   "stats": {
-    "total": 244,
-    "current_streak": 3,
+    "total": 248,
+    "current_streak": 4,
     "longest_streak": 95,
     "busiest_weekday": "Tue",
     "weekday_totals": {
-      "Sun": 39,
+      "Sun": 41,
       "Mon": 34,
       "Tue": 49,
       "Wed": 32,
       "Thu": 25,
       "Fri": 37,
-      "Sat": 28
+      "Sat": 30
     }
   }
 }
